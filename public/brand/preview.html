@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YISU Studio Logo 预览 - 梵高《星夜》风格</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0d47a1 0%, #1a237e 50%, #283593 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      color: white;
+    }
+    
+    h1 {
+      margin-bottom: 40px;
+      font-size: 2.5em;
+      text-align: center;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    }
+    
+    .preview-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      align-items: center;
+      max-width: 1200px;
+    }
+    
+    .preview-item {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+    
+    .preview-item h2 {
+      margin-bottom: 20px;
+      font-size: 1.5em;
+    }
+    
+    .logo-large {
+      width: 400px;
+      height: 400px;
+      margin: 0 auto;
+    }
+    
+    .logo-medium {
+      width: 200px;
+      height: 200px;
+      margin: 0 auto;
+    }
+    
+    .logo-small {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto;
+    }
+    
+    .info {
+      margin-top: 40px;
+      text-align: center;
+      opacity: 0.9;
+      line-height: 1.8;
+    }
+    
+    .info code {
+      background: rgba(0,0,0,0.3);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌟 YISU Studio Logo 预览</h1>
+  
+  <div class="preview-container">
+    <!-- 大尺寸预览 -->
+    <div class="preview-item">
+      <h2>大尺寸 (1024x1024)</h2>
+      <img src="logo_starry.svg" alt="YISU Studio Logo" class="logo-large" />
+    </div>
+    
+    <!-- 中等尺寸预览 -->
+    <div class="preview-item">
+      <h2>中等尺寸 (200x200)</h2>
+      <img src="logo_starry.svg" alt="YISU Studio Logo" class="logo-medium" />
+    </div>
+    
+    <!-- 导航栏尺寸预览 -->
+    <div class="preview-item">
+      <h2>导航栏尺寸 (128x128)</h2>
+      <img src="logo_starry.svg" alt="YISU Studio Logo" class="logo-small" />
+    </div>
+  </div>
+  
+  <div class="info">
+    <p><strong>设计元素：</strong></p>
+    <p>✓ Y 字母（梵高粗笔触风格）</p>
+    <p>✓ 四角星芒 ✦（金黄中心 + 蓝色晕染）</p>
+    <p>✓ 三条弧形光流（梵高波浪笔触）</p>
+    <br>
+    <p><strong>颜色方案：</strong> 星夜蓝紫 + 金黄星芒 + 橙色光流</p>
+    <br>
+    <p><strong>文件位置：</strong> <code>/public/brand/logo_starry.svg</code></p>
+    <p><strong>导航栏已更新：</strong> 使用 <code>/brand/logo_starry_small.png</code></p>
+  </div>
+</body>
+</html>
+
+
